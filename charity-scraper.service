@@ -5,4 +5,5 @@ After=network-online.target
 
 [Service]
 Type=oneshot
+Environment=CHROMIUM_PATH=/usr/bin/chromium
 ExecStart=%h/charity-scraper/run.sh
