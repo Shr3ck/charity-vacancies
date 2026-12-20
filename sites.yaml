@@ -1,0 +1,36 @@
+# One entry per charity vacancies page.
+# url: the page that LISTS current jobs (open it in your browser first to check).
+# link_selector (optional): CSS selector for job links if the default "a" picks up too much.
+# Entries with an empty url are skipped until you fill them in.
+
+sites:
+  - name: Florence Nightingale Hospice
+    url: https://fnhospice.org.uk/job-vacancies/
+  - name: Hospice of St Francis
+    url: https://www.stfrancis.org.uk/work-with-us/careers
+  - name: Helen & Douglas House
+    url: https://helenanddouglas.current-vacancies.com/
+  - name: Rennie Grove Peace Hospice Care
+    url: https://renniegrovepeace.current-vacancies.com/Careers/Rennie-Grove-Peace-Hospice-Vacancy-Search-Page-3354
+  - name: Sobell House Hospice
+    url: https://sobellhouse.org/professionals/join-our-team/   # job links read "View this job", so titles don't match the filter
+  - name: Oxfam
+    url: https://jobs.oxfam.org.uk/jobs/vacancy/find/results/   # all UK roles; the Retail/location filters only work inside a browser session
+  - name: Thames Hospice
+    url: https://www.thameshospice.org.uk/vacancies/   # job links read "Find out more", so titles don't match the filter
+  - name: South Bucks Hospice
+    url: ""   # merged into Florence Nightingale Hospice Charity: sbh.org.uk/vacancies redirects to fnhospice.org.uk, covered by the entry above
+  - name: RSPCA Buckinghamshire South
+    url: ""   # no vacancies page on rspca-southbucks.org.uk (/vacancies is a 404); roles appear on charityjob.co.uk instead
+  - name: British Heart Foundation
+    url: https://jobs.bhf.org.uk/vacancies/vacancy-search-results.aspx
+  - name: Cancer Research UK
+    url: https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers
+  - name: Sue Ryder
+    url: https://careers.sueryder.org/SueRyder/jobs
+  - name: Age UK Buckinghamshire
+    url: https://www.ageuk.org.uk/buckinghamshire/get-involved/work-with-us/
+  - name: Shaw Trust
+    url: https://jobs.shaw-trust.org.uk/Search.aspx
+  - name: Newlife
+    url: https://careers.newlifecharity.co.uk/all-vacancies   # job links read "Find out more", so titles don't match the filter

@@ -1,0 +1,8 @@
+[Unit]
+Description=Scrape charity vacancy pages
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/charity-scraper/run.sh
