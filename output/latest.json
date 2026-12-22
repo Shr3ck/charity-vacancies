@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-21T06:40:03+00:00",
+  "scrapedAt": "2026-12-22T06:40:02+00:00",
   "sites": [
     {
       "name": "Florence Nightingale Hospice",
@@ -44,10 +44,6 @@
         {
           "title": "Deputy Shop Manager (Brighton, North Street)",
           "url": "https://jobs.oxfam.org.uk/jobs/vacancy/deputy-shop-manager-brighton-north-street-trd5702/25350/description/"
-        },
-        {
-          "title": "Deputy Shop Manager (Norwich)",
-          "url": "https://jobs.oxfam.org.uk/jobs/vacancy/deputy-shop-manager-norwich-trd5697/25318/description/"
         }
       ]
     },
@@ -81,10 +77,6 @@
         {
           "title": "Store Manager",
           "url": "https://jobs.bhf.org.uk/vacancies/20281/store-manager.html"
-        },
-        {
-          "title": "Assistant Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/21061/assistant-store-manager.html"
         }
       ]
     },
@@ -94,8 +86,8 @@
       "status": "ok",
       "jobs": [
         {
-          "title": "Assistant Manager (Lytham)",
-          "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Lytham-Shop/Assistant-Manager--Lytham-_R034893"
+          "title": "Assistant Manager (Chorley)",
+          "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Chorley-Shop-33-Chapel-St/Assistant-Manager--Chorley-_R034772"
         }
       ]
     },
@@ -106,11 +98,11 @@
       "jobs": [
         {
           "title": "Shop Manager",
-          "url": "https://careers.sueryder.org/SueRyder/JobDescription/DttnVZqWMBs"
+          "url": "https://careers.sueryder.org/SueRyder/JobDescription/gtzK-z6aJXg"
         },
         {
           "title": "Shop Manager",
-          "url": "https://careers.sueryder.org/SueRyder/JobDescription/fvVnjxKyv5k"
+          "url": "https://careers.sueryder.org/SueRyder/JobDescription/DttnVZqWMBs"
         }
       ]
     },
