@@ -1,0 +1,128 @@
+{
+  "scrapedAt": "2026-12-23T06:40:02+00:00",
+  "sites": [
+    {
+      "name": "Florence Nightingale Hospice",
+      "page": "https://fnhospice.org.uk/job-vacancies/",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Hospice of St Francis",
+      "page": "https://www.stfrancis.org.uk/work-with-us/careers",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Helen & Douglas House",
+      "page": "https://helenanddouglas.current-vacancies.com/",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Rennie Grove Peace Hospice Care",
+      "page": "https://renniegrovepeace.current-vacancies.com/Careers/Rennie-Grove-Peace-Hospice-Vacancy-Search-Page-3354",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Sobell House Hospice",
+      "page": "https://sobellhouse.org/professionals/join-our-team/",
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Shop Manager – Thame",
+          "url": "https://sobellhouse.org/job/shop-manager-thame/"
+        }
+      ]
+    },
+    {
+      "name": "Oxfam",
+      "page": "https://jobs.oxfam.org.uk/jobs/vacancy/find/results/",
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Deputy Shop Manager (Brighton, North Street)",
+          "url": "https://jobs.oxfam.org.uk/jobs/vacancy/deputy-shop-manager-brighton-north-street-trd5702/25350/description/"
+        }
+      ]
+    },
+    {
+      "name": "Thames Hospice",
+      "page": "https://www.thameshospice.org.uk/vacancies/",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "British Heart Foundation",
+      "page": "https://jobs.bhf.org.uk/vacancies/vacancy-search-results.aspx",
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/21067/assistant-store-manager.html"
+        },
+        {
+          "title": "Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/20916/store-manager.html"
+        },
+        {
+          "title": "Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/20857/store-manager.html"
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/21070/assistant-store-manager.html"
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/20936/assistant-store-manager.html"
+        }
+      ]
+    },
+    {
+      "name": "Cancer Research UK",
+      "page": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers",
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Assistant Manager (Chorley)",
+          "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Chorley-Shop-33-Chapel-St/Assistant-Manager--Chorley-_R034772"
+        }
+      ]
+    },
+    {
+      "name": "Sue Ryder",
+      "page": "https://careers.sueryder.org/SueRyder/jobs",
+      "status": "ok",
+      "jobs": [
+        {
+          "title": "Shop Manager",
+          "url": "https://careers.sueryder.org/SueRyder/JobDescription/gtzK-z6aJXg"
+        },
+        {
+          "title": "Shop Manager",
+          "url": "https://careers.sueryder.org/SueRyder/JobDescription/DttnVZqWMBs"
+        }
+      ]
+    },
+    {
+      "name": "Age UK Buckinghamshire",
+      "page": "https://www.ageuk.org.uk/buckinghamshire/get-involved/work-with-us/",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Shaw Trust",
+      "page": "https://jobs.shaw-trust.org.uk/Search.aspx",
+      "status": "ok",
+      "jobs": []
+    },
+    {
+      "name": "Newlife",
+      "page": "https://careers.newlifecharity.co.uk/all-vacancies",
+      "status": "ok",
+      "jobs": []
+    }
+  ]
+}
