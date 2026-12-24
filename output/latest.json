@@ -1,11 +1,24 @@
 {
-  "scrapedAt": "2026-12-23T06:40:02+00:00",
+  "scrapedAt": "2026-12-24T06:40:02+00:00",
   "sites": [
     {
       "name": "Florence Nightingale Hospice",
       "page": "https://fnhospice.org.uk/job-vacancies/",
       "status": "ok",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Online Sales Deputy Manager",
+          "url": "https://fnhospice.org.uk/job-vacancies/online-sales-deputy-manager/"
+        },
+        {
+          "title": "Store Manager – Gatehouse Way",
+          "url": "https://fnhospice.org.uk/job-vacancies/store-manager-gatehouse-way-2/"
+        },
+        {
+          "title": "Store Manager – Gatehouse Way",
+          "url": "https://fnhospice.org.uk/job-vacancies/store-manager-gatehouse-way/"
+        }
+      ]
     },
     {
       "name": "Hospice of St Francis",
@@ -85,6 +98,10 @@
       "page": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers",
       "status": "ok",
       "jobs": [
+        {
+          "title": "Retail Assistant Manager Barrow Superstore",
+          "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Barrow-Superstore/Retail-Assistant-Manager-Barrow-Superstore_R034943"
+        },
         {
           "title": "Assistant Manager (Chorley)",
           "url": "https://cancerresearchuk.wd3.myworkdayjobs.com/en-US/External_Careers/job/Chorley-Shop-33-Chapel-St/Assistant-Manager--Chorley-_R034772"
