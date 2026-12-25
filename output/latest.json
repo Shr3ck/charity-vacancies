@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-24T06:40:02+00:00",
+  "scrapedAt": "2026-12-25T06:40:02+00:00",
   "sites": [
     {
       "name": "Florence Nightingale Hospice",
@@ -112,16 +112,7 @@
       "name": "Sue Ryder",
       "page": "https://careers.sueryder.org/SueRyder/jobs",
       "status": "ok",
-      "jobs": [
-        {
-          "title": "Shop Manager",
-          "url": "https://careers.sueryder.org/SueRyder/JobDescription/gtzK-z6aJXg"
-        },
-        {
-          "title": "Shop Manager",
-          "url": "https://careers.sueryder.org/SueRyder/JobDescription/DttnVZqWMBs"
-        }
-      ]
+      "jobs": []
     },
     {
       "name": "Age UK Buckinghamshire",
