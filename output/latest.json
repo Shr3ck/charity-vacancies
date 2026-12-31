@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-30T06:40:02+00:00",
+  "scrapedAt": "2026-12-31T06:40:02+00:00",
   "sites": [
     {
       "name": "Florence Nightingale Hospice",
@@ -69,6 +69,14 @@
       "jobs": [
         {
           "title": "Assistant Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/21093/assistant-store-manager.html"
+        },
+        {
+          "title": "Store Manager",
+          "url": "https://jobs.bhf.org.uk/vacancies/20747/store-manager.html"
+        },
+        {
+          "title": "Assistant Store Manager",
           "url": "https://jobs.bhf.org.uk/vacancies/21067/assistant-store-manager.html"
         },
         {
@@ -78,10 +86,6 @@
         {
           "title": "Store Manager",
           "url": "https://jobs.bhf.org.uk/vacancies/20857/store-manager.html"
-        },
-        {
-          "title": "Assistant Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/21070/assistant-store-manager.html"
         },
         {
           "title": "Assistant Store Manager",
