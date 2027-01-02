@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2027-01-01T06:40:02+00:00",
+  "scrapedAt": "2027-01-02T06:40:02+00:00",
   "sites": [
     {
       "name": "Florence Nightingale Hospice",
@@ -66,32 +66,7 @@
       "name": "British Heart Foundation",
       "page": "https://jobs.bhf.org.uk/vacancies/vacancy-search-results.aspx",
       "status": "ok",
-      "jobs": [
-        {
-          "title": "Assistant Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/21093/assistant-store-manager.html"
-        },
-        {
-          "title": "Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/20747/store-manager.html"
-        },
-        {
-          "title": "Assistant Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/21067/assistant-store-manager.html"
-        },
-        {
-          "title": "Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/20916/store-manager.html"
-        },
-        {
-          "title": "Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/20857/store-manager.html"
-        },
-        {
-          "title": "Assistant Store Manager",
-          "url": "https://jobs.bhf.org.uk/vacancies/20936/assistant-store-manager.html"
-        }
-      ]
+      "jobs": []
     },
     {
       "name": "Cancer Research UK",
